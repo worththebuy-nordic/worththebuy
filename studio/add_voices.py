@@ -150,11 +150,13 @@ def atempo_kedja(f):
     return ",".join(delar)
 
 
-SV_PITCH = {"box": 0.90, "plug": 1.10}   # svenska: samma röst för båda, olika tonhöjd
+SV_PITCH = {"box": 0.98, "plug": 1.0}   # svenska: Boxy = nst (man), produkten = alma (kvinna)
+SV_VOICE = {"box": "nst", "plug": "alma"}
 
-def sv_tala(text, ut):
-    import sv_tts
-    sv_tts.synth(re.sub(r"\bUSB\b", "U S B", text.replace("USB-C", "U S B C")).replace("mAh", "milliamperetimmar"), str(ut), length_scale=0.92)
+def sv_tala(vem, text, ut):
+    import shutil, sv_tts
+    p, _ = sv_tts.say(text, SV_VOICE[vem])   # samma cache som render_product använder för tajmingen
+    shutil.copy(p, ut)
 
 
 def main(video, testlage=False, motor="kokoro"):
@@ -175,8 +177,9 @@ def main(video, testlage=False, motor="kokoro"):
                     KOKORO[roll] = {**KOKORO.get(roll, {}), **inst}
                 if data.get("lang") == "sv" and motor == "kokoro":
                     motor = "sv"
-                    if "pitch" in data.get("voices", {}).get("plug", {}):
-                        SV_PITCH["plug"] = data["voices"]["plug"]["pitch"]
+                    pv = data.get("voices", {}).get("plug", {})
+                    if "pitch" in pv: SV_PITCH["plug"] = pv["pitch"]
+                    if "sv_voice" in pv: SV_VOICE["plug"] = pv["sv_voice"]
                 data = data["lines"]
             lines = [(r["who"], r.get("say", r["text"]), r["dur"], r.get("mood", "normal")) for r in data]
             print(f"Läser repliker från {kandidat.name}")
@@ -200,7 +203,7 @@ def main(video, testlage=False, motor="kokoro"):
                  f"sine=frequency={300 if vem == 'box' else 600}:duration={0.12 * len(text.split())}",
                  "-ar", "22050", "-ac", "1", str(raa)])
         elif motor == "sv":
-            sv_tala(text, raa)
+            sv_tala(vem, text, raa)
         elif motor == "kokoro":
             kokoro_tala(vem, text, raa)
         else:
@@ -222,7 +225,9 @@ def main(video, testlage=False, motor="kokoro"):
             "shock": "",
             "smug":  "",
         }.get(mood, "")
-        filt = f"asetrate={int(sr * p)},aresample=44100,{atempo_kedja(f)}{fx}"
+        polish = (",highpass=f=90,equalizer=f=250:t=q:w=1:g=1.5,equalizer=f=3200:t=q:w=1.2:g=3,"
+                  "acompressor=threshold=-20dB:ratio=3:attack=5:release=80:makeup=2") if motor == "sv" else ""
+        filt = f"asetrate={int(sr * p)},aresample=44100,{atempo_kedja(f)}{polish}{fx}"
         klar = ROSTER / f"rad{i:02d}.wav"
         kor(["ffmpeg", "-y", "-loglevel", "error", "-i", str(raa), "-af",
              f"{filt},apad=pad_dur=0.05", "-ac", "2", str(klar)])

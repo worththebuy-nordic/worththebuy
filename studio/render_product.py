@@ -51,7 +51,8 @@ P = {
     "name": spec["name"], "sub": spec["sub"],
     "lines": [tuple(l[:4]) for l in spec["lines"]] + [B.CASE if spec.get("lang", "en") == "en" else ("box", "Länk i bio. Fallet löst.", 2.0, "smug")],
     "bpm": 140, "endcard": 1.6, "enter_at": 0,
-    "voices": {"plug": {**spec.get("voice", {}), **({"pitch": spec["voice_pitch"]} if "voice_pitch" in spec else {})}, "box": B.BOXV},
+    "voices": {"plug": {**spec.get("voice", {}), **({"pitch": spec["voice_pitch"]} if "voice_pitch" in spec else {}),
+                        **({"sv_voice": spec["sv_voice"]} if "sv_voice" in spec else {})}, "box": B.BOXV},
     "say": spec.get("say", {}),
 }
 if spec.get("props"):
@@ -61,6 +62,21 @@ if spec.get("props"):
     P["props"] = pm.props
 for k in ("end_k", "end_dy", "char_dy", "hook", "case_no", "loop", "lang"):
     if k in spec: P[k] = spec[k]
+
+if P.get("lang") == "sv" and spec.get("auto_timing", True):
+    # tight pacing: each line lasts as long as its (cached) Swedish voice + a short beat, so nothing is sped up
+    import sv_tts
+    say = {"Länk i bio. Fallet löst.": "Länk i bio. Fallet... löst!", **spec.get("say", {})}
+    vmap = {"box": "nst", "plug": spec.get("sv_voice", "alma")}
+    new = []
+    for who, text, dur, mood in P["lines"]:
+        _, sec = sv_tts.say(say.get(text, text), vmap[who])
+        gap = 0.12 if mood != "shout" else 0.2
+        d = max(0.7, sec + gap)
+        if not new: d = max(d, 1.8)        # first line: time to read the hook
+        new.append((who, text, round(d, 2), mood))
+    P["lines"] = new
+    print("timing:", " ".join(f"{l[2]:.2f}" for l in new), f"= {sum(l[2] for l in new):.1f} s")
 
 if "--frames" in sys.argv:
     ims, acc = [], 0.0

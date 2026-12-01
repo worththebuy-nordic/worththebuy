@@ -1,0 +1,76 @@
+{
+ "key": "noco40_sv",
+ "lang": "sv",
+ "name": "NOCO Boost Plus GB40",
+ "sub": "Starthjälp 1000 A · USB · LED-lampa",
+ "figure": "figure_noco40.py",
+ "figure_scale": 1.35,
+ "props": "props_noco40_sv.py",
+ "voice": {},
+ "hook": "Bilen startar inte?",
+ "case_no": 22,
+ "say": {
+  "POV: -15°. Bilen startar inte.": "Minus femton. Bilen startar inte!",
+  "STOPP.": "STOPP!!",
+  "Klämmorna på. 1000 A.": "Klämmorna på. Tusen ampere!",
+  "Diesel?": "Diesel?!",
+  "Upp till 3 liter.": "Upp till tre liter!",
+  "Mörkt? Lampan på.": "Mörkt? Lampan på!",
+  "Mobilen dör? USB.": "Mobilen dör? USB!",
+  "...före: fast. Efter: på väg.": "Före: fast. Efter: på väg!"
+ },
+ "lines": [
+  [
+   "box",
+   "POV: -15°. Bilen startar inte.",
+   2.8,
+   "shock"
+  ],
+  [
+   "plug",
+   "STOPP.",
+   0.9,
+   "shout"
+  ],
+  [
+   "plug",
+   "Klämmorna på. 1000 A.",
+   2.4,
+   "smug"
+  ],
+  [
+   "box",
+   "Diesel?",
+   0.95,
+   "normal"
+  ],
+  [
+   "plug",
+   "Upp till 3 liter.",
+   1.5,
+   "smug"
+  ],
+  [
+   "plug",
+   "Mörkt? Lampan på.",
+   1.4,
+   "smug"
+  ],
+  [
+   "plug",
+   "Mobilen dör? USB.",
+   2.1,
+   "smug"
+  ],
+  [
+   "box",
+   "...före: fast. Efter: på väg.",
+   2.0,
+   "shock"
+  ]
+ ],
+ "end_k": 0.8,
+ "end_dy": 0,
+ "char_dy": 170,
+ "sv_voice": "alma"
+}
