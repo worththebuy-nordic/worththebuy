@@ -153,10 +153,39 @@ def atempo_kedja(f):
 SV_PITCH = {"box": 0.98, "plug": 1.0}   # svenska: Boxy = nst (man), produkten = alma (kvinna)
 SV_VOICE = {"box": "nst", "plug": "alma"}
 
-def sv_tala(vem, text, ut):
-    import shutil, sv_tts
-    p, _ = sv_tts.say(text, SV_VOICE[vem])   # samma cache som render_product använder för tajmingen
-    shutil.copy(p, ut)
+def intonera(wav, text, mood):
+    """Svensk satsmelodi: frågor stiger mot slutet, svar/påståenden sjunker lugnt i slutet."""
+    fraga = text.rstrip().endswith(("?", "?!")) and mood != "shout"
+    if mood == "shout": return
+    d, _ = langd(wav)
+    if fraga:   start, slut, mal, n = d * 0.30, d * 0.85, 1.35, 14   # tydlig uppgång, når toppen före sista stavelsen
+    else:       start, slut, mal, n = d * 0.60, d * 0.95, 0.90, 8    # bestämd, avslutande nedgång
+    LAT = 0.12                                          # rubberband-fördröjning: skicka kommandona lite tidigare
+    cmds = ";".join(f"{max(0.0, start + (slut - start) * k / n - LAT):.3f} rubberband pitch {1 + (mal - 1) * (k / n) ** 1.2:.4f}" for k in range(1, n + 1))
+    cf = Path(str(wav) + ".cmd"); cf.write_text(cmds)
+    tmp = Path(str(wav) + ".int.wav")
+    kor(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-af",
+         f"apad=pad_dur=0.4,asendcmd=f={cf},rubberband=pitch=1.0:formant=preserved,atrim=0:{d:.3f}", str(tmp)])
+    os.replace(tmp, wav); cf.unlink()
+
+
+def sv_tala(vem, text, ut, mood="normal"):
+    """Varje fråga/svar-del ("Mörkt? Lampan på.") får sin egen melodi: frågan stiger, svaret sjunker."""
+    import shutil, re as _re, sv_tts
+    delar = [d.strip() for d in _re.findall(r"[^?]+\?!?|[^?]+$", text) if d.strip()]
+    if len(delar) <= 1:
+        p, _ = sv_tts.say(text, SV_VOICE[vem])   # samma cache som render_product använder för tajmingen
+        shutil.copy(p, ut); intonera(ut, text, mood); return
+    filer = []
+    for j, d in enumerate(delar):
+        p, _ = sv_tts.say(d, SV_VOICE[vem])
+        f = Path(str(ut) + f".del{j}.wav"); shutil.copy(p, f); intonera(f, d, mood); filer.append(f)
+    inp = sum((["-i", str(f)] for f in filer), [])
+    n = len(filer)
+    kedja = "".join(f"[{k}:a]" + ("apad=pad_dur=0.10," if k < n - 1 else "") + f"anull[a{k}];" for k in range(n))
+    kor(["ffmpeg", "-y", "-loglevel", "error", *inp, "-filter_complex",
+         kedja + "".join(f"[a{k}]" for k in range(n)) + f"concat=n={n}:v=0:a=1[o]", "-map", "[o]", str(ut)])
+    for f in filer: f.unlink()
 
 
 def main(video, testlage=False, motor="kokoro"):
@@ -203,7 +232,7 @@ def main(video, testlage=False, motor="kokoro"):
                  f"sine=frequency={300 if vem == 'box' else 600}:duration={0.12 * len(text.split())}",
                  "-ar", "22050", "-ac", "1", str(raa)])
         elif motor == "sv":
-            sv_tala(vem, text, raa)
+            sv_tala(vem, text, raa, mood)
         elif motor == "kokoro":
             kokoro_tala(vem, text, raa)
         else:
@@ -217,7 +246,8 @@ def main(video, testlage=False, motor="kokoro"):
         f = (sek / p) / mal_langd
         # Inlevelse: tonhöjd och effekter per känsla
         p *= {"shout": 1.10, "shock": 1.06}.get(mood, 1.0)
-        if text.rstrip().endswith(("?", "?!")) and mood != "shout": p *= 1.03
+        if text.rstrip().endswith(("?", "?!")) and mood != "shout": p *= 1.06 if motor == "sv" else 1.03   # frågor: ljusare, nyfiken
+        elif motor == "sv" and mood == "smug": p *= 0.98                                                      # svar: lugn och säker
         f = (sek / p) / mal_langd
         fx = {
             "shout": ",acompressor=threshold=-24dB:ratio=8:attack=2:release=60:makeup=4,"

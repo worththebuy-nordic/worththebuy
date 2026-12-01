@@ -70,7 +70,9 @@ if P.get("lang") == "sv" and spec.get("auto_timing", True):
     vmap = {"box": "nst", "plug": spec.get("sv_voice", "alma")}
     new = []
     for who, text, dur, mood in P["lines"]:
-        _, sec = sv_tts.say(say.get(text, text), vmap[who])
+        import re as _re
+        parts = [x.strip() for x in _re.findall(r"[^?]+\?!?|[^?]+$", say.get(text, text)) if x.strip()] or [text]
+        sec = sum(sv_tts.say(x, vmap[who])[1] for x in parts) + 0.10 * (len(parts) - 1)
         gap = 0.12 if mood != "shout" else 0.2
         d = max(0.7, sec + gap)
         if not new: d = max(d, 1.8)        # first line: time to read the hook
