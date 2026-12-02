@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://worththebuy-nordic.github.io/worththebuy/sitemap.xml

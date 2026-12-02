@@ -1,0 +1,40 @@
+{
+ "slug": "smarta-laddprylar",
+ "title": "Smarta laddprylar – 5 julklappar till den som alltid har låg batterinivå",
+ "description": "Julklappstips för mobil och laptop: snabbladdare, powerbanks med inbyggd kabel, magnetisk powerbank och smart grenuttag. Fakta utan krångel.",
+ "date": "2026-12-02",
+ "intro": [
+  "Känner du någon vars mobil alltid ligger på 3 %? Laddprylar är julklappar som faktiskt används varje dag. Här är fem smarta varianter – från en liten laddare som klarar laptopen till powerbanks som inte kräver någon extra kabel.",
+  "Vi skriver bara fakta som tillverkaren anger. Kontrollera alltid att produkten passar mottagarens telefon innan du köper."
+ ],
+ "items": [
+  {"key": "ugreen65", "cat": "Laddare", "name": "UGREEN Nexode 65 W (3 portar)",
+   "heading": "En laddare till laptop, mobil och hörlurar",
+   "text": "En kompakt GaN-laddare som kan ersätta flera vanliga laddare – bra i resväskan eller på skrivbordet.",
+   "facts": ["65 W max", "2 USB-C + 1 USB-A", "GaN-teknik", "66 × 40 × 31 mm", "Laddar MacBook Air/Pro, iPad och mobiler"],
+   "link": "https://www.amazon.se/dp/B091BRJSRN?tag=worththebuy0c-21"},
+  {"key": "ankerladdare", "cat": "Laddare", "name": "Anker 511 Nano 3 (30 W)",
+   "heading": "Liten laddare med kraft nog för MacBook Air",
+   "text": "För den som bara behöver en port men vill ladda snabbt. Ryms lätt i fickan.",
+   "facts": ["30 W USB-C", "Kan ladda MacBook Air"],
+   "note": "Tänk på: kabel ingår inte.",
+   "link": "https://www.amazon.se/dp/B0B2VQ462Z?tag=worththebuy0c-21"},
+  {"key": "zolo20k", "cat": "Powerbank", "name": "Anker Zolo Power Bank 20 000 mAh",
+   "heading": "Glömt kabeln? Den sitter fast",
+   "text": "En stor powerbank med inbyggd USB-C-kabel, så den är alltid redo – och en extra port för en enhet till.",
+   "facts": ["20 000 mAh", "30 W max", "Inbyggd USB-C-kabel + en USB-C-port", "Laddas på cirka 2,5 timmar med en 20 W-laddare", "318 g"],
+   "link": "https://www.amazon.se/dp/B0CZ9LH53B?tag=worththebuy0c-21"},
+  {"key": "maggo10k", "cat": "Magnetisk powerbank", "name": "Anker MagGo Power Bank 10K",
+   "heading": "Klicka fast på iPhonen och ladda trådlöst",
+   "text": "En magnetisk powerbank med skärm och inbyggt ställ – mobilen kan stå upp och ladda medan man tittar på film.",
+   "facts": ["10 000 mAh", "15 W Qi2 magnetisk trådlös laddning", "Skärm som visar batteriprocent", "Inbyggt hopfällbart ställ"],
+   "note": "Tänk på: för iPhone med MagSafe/Qi2.",
+   "link": "https://www.amazon.se/dp/B0CFDQ9QH5?tag=worththebuy0c-21"},
+  {"key": "tapop300", "cat": "Smart grenuttag", "name": "Tapo P300 smart grenuttag",
+   "heading": "Styr laddning och lampor från mobilen",
+   "text": "Ett grenuttag där varje uttag kan styras för sig i appen – med scheman och timer. Plus USB-portar för laddning.",
+   "facts": ["3 smarta uttag som styrs var för sig", "1 USB-C + 2 USB-A, upp till 18 W", "Scheman, nedräkningstimer och bortaläge", "Fungerar med Alexa, Google Assistant och Apple Home – ingen hubb behövs"],
+   "link": "https://www.amazon.se/dp/B0BGSHS9FN?tag=worththebuy0c-21"}
+ ],
+ "outro": "Osäker på vad du ska välja? En laddare med flera portar passar nästan alla. Powerbanken med inbyggd kabel är en säker klapp till den som alltid glömmer kabeln, och MagGo passar den som har iPhone."
+}

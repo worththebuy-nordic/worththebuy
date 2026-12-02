@@ -1,0 +1,40 @@
+{
+ "slug": "julklappar-till-bilagaren",
+ "title": "Julklappar till bilägaren – 5 smarta prylar för vintern",
+ "description": "Julklappstips till den som kör bil: starthjälp, billaddare, mobilhållare, isskrapa och handvärmare. Praktiska prylar för kalla vintermorgnar.",
+ "date": "2026-12-02",
+ "intro": [
+  "Kalla morgnar, frostiga rutor och en mobil som dör på väg till jobbet – vintern är tuff för den som kör bil. Här är fem praktiska julklappar som löser riktiga vinterproblem, från bilen som inte startar till händerna som fryser.",
+  "Alla prylar finns på Amazon.se. Vi skriver bara fakta som tillverkaren eller produktsidan anger – kolla alltid modell och kompatibilitet innan du köper."
+ ],
+ "items": [
+  {"key": "noco40", "cat": "Starthjälp", "name": "NOCO Boost Plus GB40",
+   "heading": "När bilen inte startar en kall morgon",
+   "text": "En litiumstarthjälp som ryms i handskfacket. Du behöver ingen annan bil eller startkablar – klämmorna kopplas direkt till batteriet. Den fungerar också som powerbank och ficklampa.",
+   "facts": ["1000 A toppström", "Startar 12 V-bensinmotorer upp till 6 liter och dieselmotorer upp till 3 liter", "USB-uttag som laddar mobilen", "Inbyggd LED-ficklampa på 100 lumen", "Klämmor och USB-C-kabel ingår"],
+   "note": "Tänk på: för 12 V-system, alltså vanliga personbilar.",
+   "link": "https://www.amazon.se/dp/B015TKUPIC?tag=worththebuy0c-21"},
+  {"key": "anker535", "cat": "Billaddare", "name": "Anker 535 billaddare 67 W",
+   "heading": "Laptop och mobil laddar samtidigt i bilen",
+   "text": "Sitter i cigarettuttaget och har tre portar. Bra för den som pendlar, jobbar från bilen eller har passagerare som också vill ladda.",
+   "facts": ["67 W totalt", "2 USB-C + 1 USB-A", "Upp till 67 W från en USB-C-port – räcker till en MacBook Pro", "Fungerar i 12 V- och 24 V-uttag", "USB-C-kabel ingår"],
+   "link": "https://www.amazon.se/dp/B0BSVB93DK?tag=worththebuy0c-21"},
+  {"key": "esr", "cat": "Mobilhållare", "name": "ESR HaloLock bilhållare",
+   "heading": "Mobilen på plats för navigering",
+   "text": "En magnetisk hållare för iPhone med MagSafe. Mobilen klickar fast och kan vridas åt alla håll, så GPS:en syns utan att du behöver hålla i telefonen.",
+   "facts": ["Magnetiskt grepp på 2 300 g", "Kan roteras 360°", "För iPhone med MagSafe"],
+   "note": "Tänk på: hållaren laddar inte mobilen – kombinera gärna med billaddaren ovan.",
+   "link": "https://www.amazon.se/dp/B0B38P9TF8?tag=worththebuy0c-21"},
+  {"key": "isskrapa", "cat": "Isskrapa", "name": "LYVANAS isskrapa",
+   "heading": "Frostig ruta varje morgon",
+   "text": "En enkel klapp: en isskrapa med bredare blad och ett handtag som är skönt att hålla i, även med kalla händer.",
+   "facts": ["Brett skrapblad", "Vadderat, halkfritt handtag med tumstöd"],
+   "link": "https://www.amazon.se/dp/B0BCQNN2LG?tag=worththebuy0c-21"},
+  {"key": "handvarmare", "cat": "Handvärmare", "name": "Uppladdningsbar handvärmare (2-pack)",
+   "heading": "Varma händer medan bilen värms upp",
+   "text": "Två laddbara handvärmare – en till varje ficka. Praktiskt när ratten är iskall eller när man skrapar rutan.",
+   "facts": ["Blir varm på cirka 2 sekunder", "3 värmenivåer", "2-pack", "Upp till 20 timmar på full laddning"],
+   "link": "https://www.amazon.se/dp/B0CHJ8MM7F?tag=worththebuy0c-21"}
+ ],
+ "outro": "Vill du ge något större? Starthjälpen är den klapp som gör mest nytta den dagen bilen inte vill starta. Vill du hålla nere budgeten fungerar isskrapan och handvärmarna bra som komplement eller i julstrumpan."
+}
