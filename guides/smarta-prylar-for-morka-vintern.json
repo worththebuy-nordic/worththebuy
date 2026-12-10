@@ -1,0 +1,42 @@
+{
+ "slug": "smarta-prylar-for-morka-vintern",
+ "title": "Smarta prylar för den mörka vintern – 5 saker som gör kvällarna ljusare",
+ "description": "Smarta prylar för mörka vinterkvällar: LED-ljus med timer, smarta lampor, utomhusuttag till julbelysningen, lysande hundhalsband och läsplatta.",
+ "date": "2026-12-10",
+ "intro": [
+  "När det är mörkt när du går till jobbet och mörkt igen när du kommer hem blir belysning och kvällsrutiner viktigare än vanligt. Här är fem prylar som gör den svenska vintern lite enklare: ljus som släcker sig själva, lampor och julbelysning som styrs från mobilen, ett halsband som syns på kvällspromenaden och en läsplatta för långa kvällar i soffan.",
+  "Alla prylar finns på Amazon.se. Vi skriver bara fakta som tillverkaren eller produktsidan anger – kolla alltid modell och detaljer innan du köper."
+ ],
+ "items": [
+  {"key": "ledljus", "cat": "Hem", "name": "Rhytsing LED-blockljus 3-pack med timer",
+   "heading": "Levande känsla i fönstret – utan öppen låga",
+   "text": "Blockljus med lysdioder som fladdrar som riktiga ljus. Med timern släcks de av sig själva efter 4 eller 8 timmar, så du slipper gå runt och blåsa ut ljus innan du lägger dig. Passar hem med barn eller katter och den som vill ha adventsmys i fönstret.",
+   "facts": ["3 ljus i förpackningen", "Fjärrkontroll med timer på 4 eller 8 timmar", "Ingen öppen låga", "Varmvitt, fladdrande sken"],
+   "link": "https://www.amazon.se/dp/B07L8Y4FT2?tag=worththebuy0c-21"},
+  {"key": "tapolampa", "cat": "Smarta hem", "name": "Tapo L530E smart lampa (2-pack)",
+   "heading": "Tänd hallen innan du kommer hem",
+   "text": "Smarta glödlampor som du styr från mobilen eller med rösten. Låt hallampan tändas innan du kommer hem på kvällen, eller välj ett varmare ljus när det är mörkt redan på eftermiddagen. Lamporna skruvas i som vanliga glödlampor och kopplar upp sig direkt mot hemmets wifi.",
+   "facts": ["16 miljoner färger", "Fungerar med Alexa och Google Assistant", "Ingen hubb behövs – ansluts via wifi", "2 lampor i förpackningen"],
+   "note": "Tänk på: lamporna kräver wifi i hemmet. Kontrollera att sockeln passar dina armaturer innan du köper.",
+   "link": "https://www.amazon.se/dp/B08QRQQ53T?tag=worththebuy0c-21"},
+  {"key": "merossute", "cat": "Smarta hem", "name": "Meross smart utomhusuttag (2 uttag, IP44)",
+   "heading": "Julbelysningen tänds och släcks av sig själv",
+   "text": "Ett smart dubbeluttag för utomhusbruk. Koppla in julbelysningen på altanen eller i trädgården och låt appen tända den när det skymmer – du slipper gå ut i snön i tofflorna för att släcka. Varje uttag kan styras för sig, till exempel ljusslingan i det ena och stjärnan i det andra.",
+   "facts": ["2 utomhusuttag som styrs var för sig i appen", "Väderskyddat hölje och uttagslock enligt IP44", "Scheman per uttag, även efter soluppgång och solnedgång", "Fungerar med Amazon Alexa och Google Assistant"],
+   "note": "Tänk på: uttaget fungerar bara med 2,4 GHz-wifi, så wifi-signalen behöver nå ut dit där uttaget sitter.",
+   "link": "https://www.amazon.se/dp/B08L3KSJZP?tag=worththebuy0c-21"},
+  {"key": "hundhalsband", "cat": "Husdjur", "name": "AUAUY LED-hundhalsband (uppladdningsbart)",
+   "heading": "Syns på den mörka kvällspromenaden",
+   "text": "Ett halsband med inbyggt ljus som gör hunden lättare att se för bilister, cyklister och dig själv när den springer lös i mörkret. En liten och praktisk julklapp till hundägaren som går långa promenader i vintermörkret.",
+   "facts": ["Laddas via USB", "3 ljuslägen"],
+   "note": "Tänk på: mät hundens hals och kontrollera storleken på produktsidan innan du köper.",
+   "link": "https://www.amazon.se/dp/B0BN3K3ND5?tag=worththebuy0c-21"},
+  {"key": "kindle", "cat": "Läsning", "name": "Kindle Paperwhite 16 GB",
+   "heading": "Långa vinterkvällar med en bok – utan aviseringar",
+   "text": "En läsplatta för den som vill läsa mer och scrolla mindre. Den har inga sociala medier eller aviseringar som stör, och batteriet räcker länge mellan laddningarna. Passar lika bra i soffan som i badet eller på julresan.",
+   "facts": ["Batteri som räcker upp till 12 veckor", "Vattentät", "Inga sociala medier eller aviseringar"],
+   "note": "Tänk på: batteritiden är en uppgift om upp till 12 veckor och beror på hur mycket och hur du läser.",
+   "link": "https://www.amazon.se/dp/B0CFPWLGF2?tag=worththebuy0c-21"}
+ ],
+ "outro": "Ett tips: börja med det som stör dig mest i vardagen. Är det ljusen som ska släckas varje kväll räcker LED-ljusen med timer långt, och är det julbelysningen ute som ska tändas och släckas är det smarta utomhusuttaget som gör mest skillnad. Fler idéer hittar du bland våra andra köpguider."
+}
