@@ -1,0 +1,42 @@
+{
+ "slug": "julklappar-till-den-som-reser",
+ "title": "Julklappar till den som reser – 5 smarta reseprylar",
+ "description": "Julklappstips till den som reser: AirTag för väskan, fickstor powerbank, tålig högtalare, läslampa med klämma och läsplatta för långa resdagar.",
+ "date": "2026-12-17",
+ "intro": [
+  "Den som reser mycket har oftast redan resväska och nackkudde. Det som saknas brukar vara de små sakerna som gör resdagen enklare: att veta var väskan är, att mobilen inte dör på flygplatsen, lite musik på hotellrummet och något att läsa när tåget står still. Här är fem julklappstips till den som hellre är på väg än hemma.",
+  "Alla prylar finns på Amazon.se. Vi skriver bara fakta som tillverkaren eller produktsidan anger – kolla alltid modell och kompatibilitet innan du köper."
+ ],
+ "items": [
+  {"key": "airtag2", "cat": "Resor", "name": "Apple AirTag 4-pack (2:a generationen)",
+   "heading": "Vet var resväskan är – även när den inte kom med",
+   "text": "Små brickor som du lägger i resväskan, handbagaget eller fäster vid nyckelknippan. Försvinner något visar iPhonen var det är, och på nära håll guidar den dig fram till rätt väska eller ficka. Fyra brickor räcker till både väskor och nycklar – eller till att dela med resesällskapet.",
+   "facts": ["4 brickor i förpackningen", "Precisionssökning från upp till 50 % längre avstånd än förra generationen", "Högtalaren är 50 % högre och hörs på upp till dubbelt så långt avstånd jämfört med förra generationen", "Vattentålig enligt IP67", "Knappcellsbatteri (CR2032) som du byter själv", "31,9 mm bred och väger 11,8 g"],
+   "note": "Tänk på: AirTag kräver iPhone (iOS 26.2.1 eller senare) och ett Apple-konto – den fungerar inte med Android-telefoner.",
+   "link": "https://www.amazon.se/dp/B0GJTGX52Z?tag=worththebuy0c-21"},
+  {"key": "nano5k", "cat": "Laddning", "name": "Anker Nano powerbank 5 000 mAh",
+   "heading": "Extra batteri utan att leta efter kabeln",
+   "text": "En liten powerbank med en vikbar USB-C-kontakt som du kopplar direkt i mobilen. Ingen kabel som ska trassla i fickan eller glömmas på hotellet – fäll ut kontakten och ladda medan du väntar på tåget eller står i säkerhetskontrollen.",
+   "facts": ["5 000 mAh", "Upp till 22,5 W", "Inbyggd vikbar USB-C-kontakt – ingen kabel behövs för att ladda mobilen", "Passar mobilskal upp till 4,9 mm tjocka", "0,6 m USB-C-kabel ingår för att ladda upp powerbanken"],
+   "note": "Tänk på: fungerar bara direkt med mobiler som har USB-C (till exempel iPhone 15 och senare eller Android). iPhone 12–14 behöver en separat kabel.",
+   "link": "https://www.amazon.se/dp/B0C6XK77HJ?tag=worththebuy0c-21"},
+  {"key": "jbl", "cat": "Ljud", "name": "JBL Go 4",
+   "heading": "Musik på hotellrummet och vid poolen",
+   "text": "En liten bluetooth-högtalare som tar lite plats i packningen. Mobilens egen högtalare räcker sällan i ett hotellrum eller på stranden, och den här tål både damm och vatten. Reser ni två kan ni koppla ihop två högtalare för stereoljud.",
+   "facts": ["Vatten- och dammtålig enligt IP67", "Upp till 7 timmars speltid plus 2 timmar med Playtime Boost", "Två högtalare kan kopplas ihop för stereo"],
+   "link": "https://www.amazon.se/dp/B0CX5C6WP3?tag=worththebuy0c-21"},
+  {"key": "glocusent", "cat": "Läsning", "name": "Glocusent mini läslampa med klämma",
+   "heading": "Läs på nattåget utan att väcka någon",
+   "text": "En liten lampa som du klämmer fast på boken. Den lyser upp sidan i stället för hela kupén eller hotellrummet, så att resesällskapet kan sova medan du läser. Den laddas via USB och tar nästan ingen plats i väskan.",
+   "facts": ["Läslampa med klämma", "16 lysdioder", "Upp till 80 timmar per laddning", "3 färglägen och 5 ljusstyrkor", "Laddas via USB"],
+   "note": "Tänk på: 80 timmar är en uppgift om upp till – batteritiden beror på vilken ljusstyrka du använder.",
+   "link": "https://www.amazon.se/dp/B08VH7CRK3?tag=worththebuy0c-21"},
+  {"key": "kindle", "cat": "Läsning", "name": "Kindle Paperwhite 16 GB",
+   "heading": "Ett helt bibliotek i handbagaget",
+   "text": "En läsplatta som ersätter högen av böcker i resväskan. Batteriet räcker länge, så laddaren kan ofta stanna hemma på kortare resor, och den tål vatten – bra vid poolen eller i badet på hotellet. Inga aviseringar som stör när du väl har kommit in i boken.",
+   "facts": ["Batteri som räcker upp till 12 veckor", "Vattentät", "Inga sociala medier eller aviseringar"],
+   "note": "Tänk på: batteritiden är en uppgift om upp till 12 veckor och beror på hur mycket och hur du läser.",
+   "link": "https://www.amazon.se/dp/B0CFPWLGF2?tag=worththebuy0c-21"}
+ ],
+ "outro": "Ett tips: tänk på hur personen reser. Den som checkar in väskor har mest nytta av AirTag, den som pendlar långt eller tar nattåg uppskattar läslampan och Kindle, och den som alltid har låg batterinivå på flygplatsen blir glad över powerbanken. Fler idéer hittar du bland våra andra köpguider."
+}
